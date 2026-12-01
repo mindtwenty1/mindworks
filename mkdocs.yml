@@ -1,0 +1,72 @@
+site_name: Dementia Wiki
+site_description: Guide to Dementia, a Minecraft horror mod about forgetting
+site_url: https://mindtwenty1.github.io/mindworks/dementia/
+docs_dir: docs
+site_dir: site/dementia
+theme:
+  name: material
+  logo: img/icon.png
+  favicon: img/icon.png
+  palette:
+    scheme: slate
+    primary: black
+    accent: deep purple
+  features:
+    - navigation.instant
+    - navigation.sections
+    - navigation.top
+    - search.highlight
+    - content.tooltips
+  font: false
+plugins:
+  - search
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - attr_list
+  - md_in_html
+  - pymdownx.keys
+  - toc:
+      permalink: true
+extra_css:
+  - style.css
+nav:
+  - Home: index.md
+  - Getting started: getting-started.md
+  - How it works: how-it-works.md
+  - Symptoms: symptoms.md
+  - The Tangle:
+      - What it is: tangle/index.md
+      - How it looks: tangle/looks.md
+      - Your pet: tangle/pet.md
+      - Finding them: tangle/quest.md
+      - Lost friends: tangle/multiplayer.md
+  - Coping: coping.md
+  - Camera and photos: camera.md
+  - Songs: songs.md
+  - Playing with friends: friends.md
+  - Advancements: advancements.md
+  - Tips: tips.md
+  - Commands and config: config.md
+  - FAQ: faq.md
+extra:
+  alternate:
+    - name: English
+      link: /mindworks/dementia/
+      lang: en
+    - name: Русский
+      link: /mindworks/dementia/ru/
+      lang: ru
+    - name: Español
+      link: /mindworks/dementia/es/
+      lang: es
+    - name: Português
+      link: /mindworks/dementia/pt/
+      lang: pt
+    - name: 日本語
+      link: /mindworks/dementia/ja/
+      lang: ja
+    - name: 中文
+      link: /mindworks/dementia/zh/
+      lang: zh

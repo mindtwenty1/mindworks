@@ -1,0 +1,19 @@
+.md-typeset img { border-radius: 4px; }
+.md-typeset figure { margin: 1.2em auto; }
+.md-typeset figcaption { font-style: italic; opacity: .75; }
+.md-typeset .hero { position: relative; overflow: hidden; border-radius: 4px; }
+.md-typeset .hero img { display: block; width: 100%; border-radius: 0; }
+.md-typeset .hero .drift {
+  position: absolute; inset: 0;
+  -webkit-mask-image: linear-gradient(#000 30%, transparent 48%);
+  mask-image: linear-gradient(#000 30%, transparent 48%);
+  transform-origin: 50% 20%;
+  animation: drift 16s ease-in-out infinite alternate;
+}
+@keyframes drift {
+  0%   { transform: translate(0, 0) rotate(0); opacity: .25; }
+  50%  { transform: translate(-6px, -9px) rotate(-.6deg); opacity: .8; }
+  100% { transform: translate(5px, -4px) rotate(.4deg); opacity: .45; }
+}
+@media (prefers-reduced-motion: reduce) { .md-typeset .hero .drift { animation: none; opacity: 0; } }
+.md-typeset audio { width: 100%; max-width: 480px; display: block; margin: .3em 0 .8em; }

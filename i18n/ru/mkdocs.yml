@@ -1,0 +1,25 @@
+INHERIT: ../../mkdocs.yml
+site_url: https://mindtwenty1.github.io/mindworks/dementia/ru/
+docs_dir: docs
+site_dir: ../../site/dementia/ru
+theme:
+  language: ru
+nav:
+  - Главная: index.md
+  - С чего начать: getting-started.md
+  - Как это работает: how-it-works.md
+  - Симптомы: symptoms.md
+  - Клубок:
+      - Что это: tangle/index.md
+      - Как это выглядит: tangle/looks.md
+      - Твой питомец: tangle/pet.md
+      - Как их найти: tangle/quest.md
+      - Потерянные друзья: tangle/multiplayer.md
+  - Как справляться: coping.md
+  - Камера и фотографии: camera.md
+  - Песни: songs.md
+  - Игра с друзьями: friends.md
+  - Достижения: advancements.md
+  - Советы: tips.md
+  - Команды и настройки: config.md
+  - Частые вопросы: faq.md

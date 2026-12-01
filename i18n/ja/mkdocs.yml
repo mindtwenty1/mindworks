@@ -1,0 +1,25 @@
+INHERIT: ../../mkdocs.yml
+site_url: https://mindtwenty1.github.io/mindworks/dementia/ja/
+docs_dir: docs
+site_dir: ../../site/dementia/ja
+theme:
+  language: ja
+nav:
+  - ホーム: index.md
+  - はじめかた: getting-started.md
+  - 仕組み: how-it-works.md
+  - 症状: symptoms.md
+  - もつれ:
+      - どんな場所か: tangle/index.md
+      - 見た目の変化: tangle/looks.md
+      - あなたのペット: tangle/pet.md
+      - 見つけ方: tangle/quest.md
+      - 迷子のフレンド: tangle/multiplayer.md
+  - 対処: coping.md
+  - カメラと写真: camera.md
+  - 歌: songs.md
+  - フレンドと遊ぶ: friends.md
+  - 進捗: advancements.md
+  - ヒント: tips.md
+  - コマンドと設定: config.md
+  - よくある質問: faq.md

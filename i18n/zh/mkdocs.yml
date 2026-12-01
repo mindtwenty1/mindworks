@@ -1,0 +1,25 @@
+INHERIT: ../../mkdocs.yml
+site_url: https://mindtwenty1.github.io/mindworks/dementia/zh/
+docs_dir: docs
+site_dir: ../../site/dementia/zh
+theme:
+  language: zh
+nav:
+  - 首页: index.md
+  - 开始游玩: getting-started.md
+  - 它如何运作: how-it-works.md
+  - 症状: symptoms.md
+  - 缠结:
+      - 它是什么: tangle/index.md
+      - 它的样子: tangle/looks.md
+      - 你的宠物: tangle/pet.md
+      - 找到他们: tangle/quest.md
+      - 迷失的朋友: tangle/multiplayer.md
+  - 应对: coping.md
+  - 相机与照片: camera.md
+  - 歌曲: songs.md
+  - 和朋友一起玩: friends.md
+  - 进度: advancements.md
+  - 小贴士: tips.md
+  - 命令与配置: config.md
+  - 常见问题: faq.md

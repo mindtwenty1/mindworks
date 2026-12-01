@@ -1,0 +1,25 @@
+INHERIT: ../../mkdocs.yml
+site_url: https://mindtwenty1.github.io/mindworks/dementia/pt/
+docs_dir: docs
+site_dir: ../../site/dementia/pt
+theme:
+  language: pt
+nav:
+  - Início: index.md
+  - Começando: getting-started.md
+  - Como funciona: how-it-works.md
+  - Sintomas: symptoms.md
+  - O Emaranhado:
+      - O que é: tangle/index.md
+      - Como é: tangle/looks.md
+      - Seu animal: tangle/pet.md
+      - Encontrá-los: tangle/quest.md
+      - Amigos perdidos: tangle/multiplayer.md
+  - Como lidar: coping.md
+  - Câmera e fotos: camera.md
+  - Músicas: songs.md
+  - Jogando com amigos: friends.md
+  - Progressos: advancements.md
+  - Dicas: tips.md
+  - Comandos e configuração: config.md
+  - Perguntas frequentes: faq.md
