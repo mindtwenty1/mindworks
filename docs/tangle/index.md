@@ -102,7 +102,7 @@ If you have a tamed pet, your most bonded one within 48 blocks of your bed when 
 
 Wake it and pet it (the hint shows your keys: "Petting calms you") and it walks you home, house by house. It gets distracted sometimes. At your real house it lies down at the foot of your bed. More on that in [Your pet](pet.md).
 
-The first time the pet wakes, you get the line "You remembered it...". Petting a pet with an echo of you kneeling beside it gives you 10 seconds of clarity. When you get there it says "This one feels... almost real."
+The first time the pet wakes, you get the line "You remembered it...". Petting a pet with an echo of you kneeling beside it gives you 10 seconds of clarity. If you never petted a pet, looking at one tells you how, and petting it there counts. When you get there it says "This one feels... almost real."
 
 Sleep in your real bed and you wake up at home. You see warm light that fades over 3 seconds. The world comes back grey and the colour seeps in over 10 seconds, with a soft chime. "You wake up at home." shows on the action bar, and then "You made it home." with the subtitle "For now." if you're alone, or "Together." if friends came.
 

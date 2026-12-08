@@ -89,3 +89,7 @@ In the Tangle songs don't play. "The song won't come."
 ## Songs you almost remember
 
 From the middle on, when no game music is playing and you're under strain, a faint, warped song you know sometimes fades in out of nowhere. Music in general starts to sound flat and muffled later on.
+
+All music sounds like an old record you remember. It crackles, plays a little slow and sounds warm and far away. The worse it gets, the more it falls apart, down to freezes and dropouts.
+
+Discs from the Songs tab crackle too, a little sad. A record in a jukebox near you plays alone. The music in your head fades under it.

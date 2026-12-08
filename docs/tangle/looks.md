@@ -100,7 +100,9 @@ Some of this you can soften in the Screen effects menu. See [Commands and config
 
 ## What you hear
 
-There's no music. You get a low drone, knocks and creaks from the doors and chests of the copies, footsteps coming up behind you, a whisper behind your head and a far wail. Sounds come from the wrong side.
+Old Minecraft songs come back in pieces. One fades in broken, almost clears, then falls apart and is gone. The longer you're lost, the shorter and fainter they get. Now and then a few eerie seconds of a disc sound in your head, an incomplete memory.
+
+Between them you get a low drone, knocks and creaks from the doors and chests of the copies, footsteps coming up behind you, a whisper behind your head and a far wail. Sounds come from the wrong side.
 
 Near the real house the drone calms down. That's one more way to tell you're close.
 
@@ -125,4 +127,4 @@ A friend standing near the Clarity Fire hears a phrase come out of the flames no
 
 ## The camera
 
-It shows NO SIGNAL and takes nothing.
+It shows NO SIGNAL, hisses like a TV with no signal and takes nothing.

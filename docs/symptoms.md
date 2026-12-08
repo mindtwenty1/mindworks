@@ -35,7 +35,7 @@ When you look at one it stops and looks back. If you walk up to it, it fades and
 
 | You forget | What happens |
 |---|---|
-| Item names | The newest items go first, the first things you ever had go last. Some become `???`, some are misspelled, later some are mixed up with something close (your iron pickaxe might be called "Stick"). Names you gave at an anvil last much longer |
+| Item names | The newest items go first, the first things you ever had go last. Some become `???`, some trail off ("Go...x?"), later some are mixed up with something close (your iron pickaxe might be called "Stick"). Names you gave at an anvil last much longer |
 | Recipes | Forgotten items leave the recipe book, and later the crafting preview drops ingredients |
 | Numbers | Stack sizes, your XP level, coordinates |
 | Meals | "Did I eat?" Sometimes a meal doesn't show on the hunger bar for a while, and later empty slots show `?`. You're not actually hungrier, you just don't know |
@@ -75,7 +75,7 @@ Home is the bed you last slept in, in each world. Most of this only happens near
 
 | What you see | What it is |
 |---|---|
-| Paintings | First another painting, later the same one but wrong, later broken canvas and strange filters. They never move while you watch |
+| Paintings | First another painting, later the same one but wrong, later broken canvas and strange filters. Every time one leaves your screen it changes. Never while you watch |
 | Little things in the house | The wood of the door, the carpet colour, a torch missing. Walk up and it's right again |
 | Someone in a bed at night | Seems to lie across the room. Up close it's only the blanket. Works with any bed, not only yours |
 | A shadow outside a window | At dusk it watches you through the glass. Cover the window, light the room or walk up to it and it goes. Dawn sends it away too |
@@ -84,7 +84,7 @@ Home is the bed you last slept in, in each world. Most of this only happens near
 ??? warning "Spoiler: home numbers"
     Changes in the house, the chest figure and doors or chests you hear behind you all start at 50%. The figure in a bed starts at 40%. It shows at night only, once per night, for up to 3 minutes. The bed must be in view, at least 14 blocks away and within 32. It goes when you come within 9 blocks and look away, or within 4. Never in clarity or the Tangle.
 
-    Paintings change in steps, only while out of sight. Another motif from 30%. The same one distorted from 50%: smears, torn rows, mirrored, upside down, drained. Broken canvas from 60%. Live filters from 80% and chaos from 95%. Clarity makes them true again the next time you look away. The window watcher also starts at 50%, only in the evening, within 12 blocks of a window you can see, and it never shows if the room is lit (light 12 or more). It goes after about 90 seconds, or at dawn. The chest figure needs a way through doors to the chest.
+    A painting changes every time it leaves your screen, once until you see it again. Another motif from 30%. The same one distorted from 50%: smears, torn rows, mirrored, upside down, drained. Broken canvas from 60%. Live filters from 80% and chaos from 95%. A filtered painting shows your face or a friend's 35% of the time, somewhere on the canvas, turned, stretched and washed out. Clarity makes them true again the next time you look away. The window watcher also starts at 50%, only in the evening, within 12 blocks of a window you can see, and it never shows if the room is lit (light 12 or more). It goes after about 90 seconds, or at dawn. The chest figure needs a way through doors to the chest.
 
 ## Outside
 

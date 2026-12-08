@@ -18,7 +18,7 @@ At a house it can get distracted.
 
 | It might | Then |
 |---|---|
-| Chase a rabbit or a chicken that bolts | Sit panting |
+| Chase a rabbit or a chicken that bolts | Sit panting a moment, then go on |
 | Go into a house beside the path | Nap on the floor next to a bed, until you use it or it wakes by itself |
 | Run laps around you | Go back to leading you |
 
@@ -32,7 +32,7 @@ If you fall behind it sits and calls, then goes looking for you. Far enough behi
     | Walked too far | If you walk 95 blocks away without finding it, it lies down near you again. You hear it up to about 24 blocks, every 6 seconds |
     | Intro | About 13.5 seconds. It gets up early if you're 6 blocks away |
     | Wrong turns | 30% of the legs, and only while home is more than two houses away |
-    | Distracted | 45% of the time at a house, and the laps are 4 |
+    | Distracted | 20% of the time at a house, then not for the next 3 houses. A chase lasts 4 seconds and the laps are 4 |
     | Calls and sleeps | Sits and calls when you're 10 blocks behind, falls asleep when you're 40 blocks off |
     | Nap | 20 seconds |
     | In a group | A pet can only show the tower to a friend after 30 seconds inside |

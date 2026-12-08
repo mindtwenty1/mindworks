@@ -71,7 +71,7 @@ In the gallery you get three more buttons.
 | "As taken" / "Remembered" | Toggles the version |
 | "Print" | Costs one paper, gives an item called "Photo" |
 
-No paper gives "You need a paper to print it". A huge photo gives "This photo is too big to print". A good print says "Printed". A printed camera photo stays called "Photo". It calms you when one of your own pets is in the shot, named or not.
+No paper gives "You need paper to print it". A huge photo gives "This photo is too big to print". A good print says "Printed". A printed camera photo stays called "Photo". It calms you when one of your own pets is in the shot, named or not.
 
 The quick way: sneak and use a paper on your own named pet (within 8 blocks). That one becomes "Photo of *name*", with the note "Holding it calms you, even when they are far away." Taking its photo with the camera also gives "You took a photo of *name*".
 
@@ -81,4 +81,4 @@ Next to Photos there's a Songs tab. Rename a music disc at an anvil to the name 
 
 ## In the Tangle
 
-The camera shows NO SIGNAL there and takes nothing.
+The camera shows NO SIGNAL there, hisses like a TV with no signal and takes nothing.
