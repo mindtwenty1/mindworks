@@ -89,3 +89,7 @@ No Emaranhado, as músicas não tocam. "A música não vem à cabeça".
 ## Músicas que você quase lembra
 
 Do meio para frente, quando nenhuma música do jogo está tocando e você está sob tensão, uma música fraca e distorcida que você conhece às vezes surge do nada. Mais tarde, a música em geral começa a soar chapada e abafada.
+
+Todas as músicas soam como um disco antigo que você lembra. Ele chia, toca um pouco mais devagar e soa quente e distante. Quanto pior fica, mais ele se desfaz, até travar e falhar.
+
+Discos da aba Músicas também chiam, um pouco tristes. Um disco numa jukebox perto de você toca sozinho. A música na sua cabeça some por baixo dele.

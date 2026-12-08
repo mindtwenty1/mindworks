@@ -102,7 +102,7 @@ Se você tiver um pet domesticado, o mais vinculado a até 48 blocos da sua cama
 
 Acorde e faça carinho nele (a dica mostra suas teclas: "Fazer carinho acalma você") e ele leva você para casa, casa por casa. Às vezes ele se distrai. Na sua casa de verdade ele se deita aos pés da sua cama. Mais sobre isso em [Seu pet](pet.md).
 
-Na primeira vez que o pet acordar, você recebe a linha "Você se lembrou..." Fazer carinho num pet com um eco de você ajoelhado ao lado dele dá 10 segundos de lucidez. Quando você chega, ele diz: "Esta parece... quase real."
+Na primeira vez que o pet acordar, você recebe a linha "Você se lembrou..." Fazer carinho num pet com um eco de você ajoelhado ao lado dele dá 10 segundos de lucidez. Se você nunca fez carinho num pet, olhar para um mostra como, e fazer carinho nele ali conta. Quando você chega, ele diz: "Esta parece... quase real."
 
 Durma na sua cama de verdade e você acorda em casa. Você vê uma luz quente que some em 3 segundos. O mundo volta cinza e a cor vai se infiltrando em 10 segundos, com um tilintar suave. "Você acorda em casa." aparece na barra de ação, e depois "Você chegou em casa." com a legenda "Por enquanto." se estiver sozinho, ou "Juntos." se amigos vieram.
 

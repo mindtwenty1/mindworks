@@ -81,4 +81,4 @@ Junto a Fotos hay una pestaña de Canciones. Renombra un disco de música en un 
 
 ## En La Maraña
 
-La cámara muestra SIN SEÑAL ahí y no toma nada.
+La cámara muestra SIN SEÑAL ahí, con un siseo como el de un televisor sin señal, y no toma nada.

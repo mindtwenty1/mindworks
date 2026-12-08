@@ -71,7 +71,7 @@ Na galeria você tem mais três botões.
 | "Como foi tirada" / "Lembrada" | Alterna a versão |
 | "Imprimir" | Custa um papel e dá um item chamado "Foto" |
 
-Sem papel aparece "Você precisa de um papel para imprimir". Uma foto enorme dá "Esta foto é grande demais para imprimir". Uma boa impressão diz "Impressa". Uma foto da câmera impressa continua se chamando "Foto". Ela acalma você quando um dos seus pets está no quadro, com nome ou sem.
+Sem papel aparece "Você precisa de papel para imprimir". Uma foto enorme dá "Esta foto é grande demais para imprimir". Uma boa impressão diz "Impressa". Uma foto da câmera impressa continua se chamando "Foto". Ela acalma você quando um dos seus pets está no quadro, com nome ou sem.
 
 O jeito rápido: agache e use um papel no seu pet com nome (a até 8 blocos). Esse vira "Foto de *nome*", com a nota "Segurá-la acalma você, mesmo quando ele está longe." Tirar a foto dele com a câmera também dá "Você tirou uma foto de *nome*".
 
@@ -81,4 +81,4 @@ Ao lado de Fotos tem uma aba Músicas. Renomeie um disco de música na bigorna c
 
 ## No Emaranhado
 
-A câmera mostra SEM SINAL lá e não tira nada.
+A câmera mostra SEM SINAL lá, chia como uma TV sem sinal e não tira nada.

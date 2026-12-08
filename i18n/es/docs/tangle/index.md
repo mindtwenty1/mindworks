@@ -102,7 +102,7 @@ Si tienes una mascota domesticada, la más unida dentro de 48 bloques de tu cama
 
 Despiértala y acaríciala (la pista muestra tus teclas: "Acariciar te calma"), y te guiará a casa, de casa en casa. A veces se distrae. En tu casa real se acuesta al pie de tu cama. Más sobre eso en [Tu mascota](pet.md).
 
-La primera vez que la mascota despierta, aparece la línea "La recordaste...". Acariciar a una mascota con un eco tuyo arrodillado a su lado te da 10 segundos de claridad. Cuando llegas, dice: "Esta parece... casi real."
+La primera vez que la mascota despierta, aparece la línea "La recordaste...". Acariciar a una mascota con un eco tuyo arrodillado a su lado te da 10 segundos de claridad. Si nunca acariciaste una mascota, mirar una te dice cómo, y acariciarla ahí cuenta. Cuando llegas, dice: "Esta parece... casi real."
 
 Duerme en tu cama real y despiertas en casa. Ves una luz cálida que se desvanece en 3 segundos. El mundo regresa gris y el color se filtra en 10 segundos, con un sonido suave de campanilla. "Despiertas en casa." aparece en la barra de acción, y luego "Llegaste a casa." con el subtítulo "Por ahora." si estás solo, o "Juntos." si vinieron amigos.
 

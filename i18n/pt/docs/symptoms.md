@@ -35,7 +35,7 @@ Quando você olha para uma, ela para e olha de volta. Se você andar até ela, e
 
 | Você esquece | O que acontece |
 |---|---|
-| Nomes de itens | Os itens mais novos somem primeiro, e as primeiras coisas que você teve somem por último. Alguns viram `???`, alguns saem com erros, depois alguns se misturam com algo parecido (sua picareta de ferro pode aparecer como "Graveto"). Nomes que você deu numa bigorna duram muito mais |
+| Nomes de itens | Os itens mais novos somem primeiro, e as primeiras coisas que você teve somem por último. Alguns viram `???`, alguns somem pela metade ("Go...x?"), depois alguns se misturam com algo parecido (sua picareta de ferro pode aparecer como "Graveto"). Nomes que você deu numa bigorna duram muito mais |
 | Receitas | Itens esquecidos saem do livro de receitas, e depois a prévia da mesa de trabalho deixa de mostrar ingredientes |
 | Números | Tamanhos de pilha, seu nível de XP, coordenadas |
 | Refeições | "Eu comi?" Às vezes uma refeição não aparece na barra de fome por um tempo, e depois slots vazios mostram `?`. Você não está mais com fome, você só não sabe |
@@ -75,7 +75,7 @@ Casa é a cama em que você dormiu por último, em cada mundo. Quase tudo isso s
 
 | O que você vê | O que é |
 |---|---|
-| Pinturas | Primeiro outra pintura, depois a mesma mas errada, depois tela quebrada e filtros estranhos. Elas nunca se mexem enquanto você olha |
+| Pinturas | Primeiro outra pintura, depois a mesma mas errada, depois tela quebrada e filtros estranhos. Toda vez que uma sai da sua tela, ela muda. Nunca enquanto você olha |
 | Pequenas coisas da casa | A madeira da porta, a cor do tapete, uma tocha que sumiu. Chegue perto e fica certo de novo |
 | Alguém numa cama à noite | Parece deitado do outro lado do cômodo. De perto é só o cobertor. Funciona com qualquer cama, não só a sua |
 | Uma sombra do lado de fora de uma janela | Ao entardecer ela te observa pelo vidro. Cubra a janela, ilumine o cômodo ou ande até ela e ela vai embora. O amanhecer também a afasta |
@@ -84,7 +84,7 @@ Casa é a cama em que você dormiu por último, em cada mundo. Quase tudo isso s
 ??? warning "Spoiler: números da casa"
     Mudanças na casa, a figura do baú e portas ou baús que você ouve atrás de você começam todos em 50%. A figura numa cama começa em 40%. Ela aparece só à noite, uma vez por noite, por até 3 minutos. A cama precisa estar à vista, a pelo menos 14 blocos e a até 32. Ela vai embora quando você chega a 9 blocos e desvia o olhar, ou a 4 blocos. Nunca na lucidez ou no Emaranhado.
 
-    As pinturas mudam em etapas, só enquanto estão fora de vista. Outro motivo a partir de 30%. O mesmo motivo distorcido a partir de 50%: borrões, linhas rasgadas, espelhadas, de cabeça para baixo, desbotadas. Tela quebrada a partir de 60%. Filtros ao vivo a partir de 80% e caos a partir de 95%. A lucidez as deixa verdadeiras de novo da próxima vez que você desviar o olhar. A figura da janela também começa em 50%, só à noite, a até 12 blocos de uma janela que você consegue ver, e nunca aparece se o cômodo estiver iluminado (luz 12 ou mais). Ela vai embora depois de uns 90 segundos, ou ao amanhecer. A figura do baú precisa de um caminho pelas portas até o baú.
+    Uma pintura muda toda vez que sai da sua tela, uma vez até você vê-la de novo. Outro motivo a partir de 30%. O mesmo motivo distorcido a partir de 50%: borrões, linhas rasgadas, espelhadas, de cabeça para baixo, desbotadas. Tela quebrada a partir de 60%. Filtros ao vivo a partir de 80% e caos a partir de 95%. Uma pintura filtrada mostra o seu rosto ou o de um amigo 35% das vezes, em algum ponto da tela, virada, esticada e desbotada. A lucidez as deixa verdadeiras de novo da próxima vez que você desviar o olhar. A figura da janela também começa em 50%, só à noite, a até 12 blocos de uma janela que você consegue ver, e nunca aparece se o cômodo estiver iluminado (luz 12 ou mais). Ela vai embora depois de uns 90 segundos, ou ao amanhecer. A figura do baú precisa de um caminho pelas portas até o baú.
 
 ## Lá fora
 

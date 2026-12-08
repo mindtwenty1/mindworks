@@ -100,7 +100,9 @@ Parte disso você pode suavizar no menu Efeitos de tela. Veja [Comandos e config
 
 ## O que você ouve
 
-Não há música. Você ouve um zumbido grave, batidas e rangidos das portas e baús das cópias, passos vindo por trás de você, um sussurro atrás da sua cabeça e um uivo distante. Os sons vêm do lado errado.
+Músicas antigas do Minecraft voltam em pedaços. Uma surge quebrada, quase se acerta, depois se desfaz e some. Quanto mais tempo você está perdido, mais curtas e fracas elas ficam. De vez em quando alguns segundos assustadores de um disco soam na sua cabeça, como uma lembrança incompleta.
+
+Entre elas você ouve um zumbido grave, batidas e rangidos das portas e baús das cópias, passos vindo por trás de você, um sussurro atrás da sua cabeça e um uivo distante. Os sons vêm do lado errado.
 
 Perto da casa de verdade o zumbido se acalma. É mais uma forma de saber que você está perto.
 
@@ -125,4 +127,4 @@ Um amigo parado perto do Fogo da Lucidez ouve de vez em quando uma frase sair da
 
 ## A câmera
 
-Ela mostra SEM SINAL e não tira nada.
+Ela mostra SEM SINAL, chia como uma TV sem sinal e não tira nada.

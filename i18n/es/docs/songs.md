@@ -89,3 +89,7 @@ En La Maraña las canciones no suenan. "La canción no te viene a la mente".
 ## Canciones que casi recuerdas
 
 Desde la mitad en adelante, cuando no suena música del juego y estás bajo presión, a veces aparece de la nada una canción débil y deformada que conoces. La música en general empieza a sonar plana y apagada más adelante.
+
+Toda la música suena como un disco viejo que recuerdas. Cruje, suena un poco lenta y se oye cálida y lejana. Cuanto peor está, más se desarma, hasta congelarse y cortarse.
+
+Los discos de la pestaña Canciones también crujen, un poco tristes. Un tocadiscos cerca de ti suena solo. La música en tu cabeza se desvanece debajo.

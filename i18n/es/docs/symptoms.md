@@ -35,7 +35,7 @@ Cuando miras una, se detiene y te devuelve la mirada. Si te acercas a ella, se d
 
 | Olvidas | Qué pasa |
 |---|---|
-| Nombres de objetos | Los objetos más nuevos se van primero, y lo primero que tuviste se va al último. Algunos se vuelven `???`, algunos se escriben mal, y más adelante algunos se confunden con algo parecido (tu pico de hierro podría llamarse "Palo"). Los nombres que pusiste en un yunque duran mucho más |
+| Nombres de objetos | Los objetos más nuevos se van primero, y lo primero que tuviste se va al último. Algunos se vuelven `???`, algunos quedan cortados ("Go...x?"), y más adelante algunos se confunden con algo parecido (tu pico de hierro podría llamarse "Palo"). Los nombres que pusiste en un yunque duran mucho más |
 | Recetas | Los objetos olvidados salen del libro de recetas, y después la vista previa de fabricación deja de mostrar ingredientes |
 | Números | Tamaños de pila, tu nivel de XP, coordenadas |
 | Comidas | "¿Comí?" A veces una comida no aparece en la barra de hambre por un rato, y después los espacios vacíos muestran `?`. En realidad no tienes más hambre, simplemente no lo sabes |
@@ -75,7 +75,7 @@ Tu casa es la cama en la que dormiste por última vez, en cada mundo. Casi todo 
 
 | Lo que ves | Qué es |
 |---|---|
-| Cuadros | Primero otro cuadro, luego el mismo pero mal, después lienzo roto y filtros extraños. Nunca se mueven mientras los miras |
+| Cuadros | Primero otro cuadro, luego el mismo pero mal, después lienzo roto y filtros extraños. Cada vez que uno sale de tu pantalla, cambia. Nunca mientras lo miras |
 | Pequeñas cosas de la casa | La madera de la puerta, el color de la alfombra, una antorcha que falta. Acércate y estará bien otra vez |
 | Alguien en una cama por la noche | Parece acostado al otro lado del cuarto. De cerca es solo la manta. Funciona con cualquier cama, no solo con la tuya |
 | Una sombra afuera de una ventana | Al atardecer te mira a través del vidrio. Tapa la ventana, ilumina el cuarto o acércate, y se va. El amanecer también la aleja |
@@ -84,7 +84,7 @@ Tu casa es la cama en la que dormiste por última vez, en cada mundo. Casi todo 
 ??? warning "Spoiler: números de la casa"
     Los cambios en la casa, la figura del cofre y las puertas o cofres que oyes detrás de ti empiezan todos en 50%. La figura en una cama empieza en 40%. Solo aparece de noche, una vez por noche, durante hasta 3 minutos. La cama debe estar a la vista, a por lo menos 14 bloques y a 32 o menos. Se va cuando te acercas a menos de 9 bloques y miras hacia otro lado, o a menos de 4 bloques. Nunca aparece en la claridad ni en La Maraña.
 
-    Los cuadros cambian por pasos, solo mientras no los ves. Otro motivo desde 30%. El mismo distorsionado desde 50%: manchas, filas rotas, espejados, de cabeza, desteñidos. Lienzo roto desde 60%. Filtros en vivo desde 80% y caos desde 95%. La claridad los vuelve a dejar bien la próxima vez que apartas la mirada. La figura de la ventana también empieza en 50%, solo por la tarde, a 12 bloques o menos de una ventana que puedas ver, y nunca aparece si el cuarto está iluminado (luz 12 o más). Se va después de unos 90 segundos, o al amanecer. La figura del cofre necesita un camino por puertas hasta el cofre.
+    Un cuadro cambia cada vez que sale de tu pantalla, una vez hasta que vuelves a verlo. Otro motivo desde 30%. El mismo distorsionado desde 50%: manchas, filas rotas, espejados, de cabeza, desteñidos. Lienzo roto desde 60%. Filtros en vivo desde 80% y caos desde 95%. Un cuadro con filtros muestra tu cara o la de un amigo 35% de las veces, en algún lugar del lienzo, girada, estirada y desteñida. La claridad los vuelve a dejar bien la próxima vez que apartas la mirada. La figura de la ventana también empieza en 50%, solo por la tarde, a 12 bloques o menos de una ventana que puedas ver, y nunca aparece si el cuarto está iluminado (luz 12 o más). Se va después de unos 90 segundos, o al amanecer. La figura del cofre necesita un camino por puertas hasta el cofre.
 
 ## Afuera
 

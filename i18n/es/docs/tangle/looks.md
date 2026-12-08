@@ -100,7 +100,9 @@ Algo de esto puedes suavizarlo en el menú de Efectos de pantalla. Mira [Comando
 
 ## Lo que oyes
 
-No hay música. Oyes un zumbido grave, golpes y crujidos de las puertas y cofres de las copias, pasos que se acercan por detrás, un susurro detrás de la cabeza y un lamento lejano. Los sonidos vienen del lado equivocado.
+Viejas canciones de Minecraft vuelven en pedazos. Una aparece rota, casi se aclara, luego se desarma y desaparece. Cuanto más tiempo estés perdido, más cortas y débiles son. De vez en cuando suenan unos segundos espeluznantes de un disco en tu cabeza, un recuerdo incompleto.
+
+Entre ellas oyes un zumbido grave, golpes y crujidos de las puertas y cofres de las copias, pasos que se acercan por detrás, un susurro detrás de la cabeza y un lamento lejano. Los sonidos vienen del lado equivocado.
 
 Cerca de la casa real el zumbido se calma. Es una forma más de saber que estás cerca.
 
@@ -125,4 +127,4 @@ Un amigo parado cerca del Fuego de claridad oye de vez en cuando una frase salir
 
 ## La cámara
 
-La cámara muestra SIN SEÑAL y no toma nada.
+La cámara muestra SIN SEÑAL, con un siseo como el de un televisor sin señal, y no toma nada.
